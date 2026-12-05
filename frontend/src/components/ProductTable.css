@@ -1,0 +1,172 @@
+.product-table-wrap {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  color: #111827;
+}
+
+.product-table th {
+  text-align: left;
+  padding: 0.75rem 0.9rem;
+  background-color: #f9fafb;
+  color: #374151;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.product-table td {
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1px solid #f1f3f5;
+  vertical-align: middle;
+}
+
+.product-table tr.is-low-stock {
+  background-color: #f3f4f6;
+}
+
+.stock-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.stock-value {
+  min-width: 2rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.stock-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  color: #111827;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.stock-btn:hover:not(:disabled) {
+  border-color: #111827;
+  background-color: #f3f4f6;
+}
+
+.stock-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.stock-badge {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  color: #374151;
+}
+
+.stock-badge.low {
+  background-color: #111827;
+  border-color: #111827;
+  color: #ffffff;
+}
+
+/* Acciones por fila (ajuste de stock y eliminación) */
+.row-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.btn-delete-flat {
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  color: #111827;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-delete-flat:hover:not(:disabled) {
+  background-color: #111827;
+  border-color: #111827;
+  color: #ffffff;
+}
+
+.btn-delete-flat:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* skeletons table */
+
+/* Skeleton de carga para la tabla */
+@keyframes table-skeleton-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.skeleton-bar,
+.skeleton-box {
+  display: inline-block;
+  background-color: #e5e7eb;
+  animation: table-skeleton-pulse 1.2s ease-in-out infinite;
+}
+
+.skeleton-bar {
+  height: 14px;
+  border-radius: 4px;
+}
+
+.skeleton-bar--xs {
+  width: 28px;
+}
+
+.skeleton-bar--sm {
+  width: 68px;
+}
+
+.skeleton-bar--md {
+  width: 105px;
+}
+
+.skeleton-bar--lg {
+  width: 175px;
+}
+
+.skeleton-box--btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+}
+
+.skeleton-box--badge {
+  width: 66px;
+  height: 22px;
+  border-radius: 4px;
+}
+
+.skeleton-box--action {
+  width: 74px;
+  height: 30px;
+  border-radius: 6px;
+}
