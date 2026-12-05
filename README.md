@@ -1,4 +1,4 @@
-# Sistema de Inventario para Barbería
+# Sistema de Inventario
 
 Aplicación full-stack de gestión de inventario diseñada para la operación diaria de una barbería local en Colombia. Permite registrar productos, monitorear existencias mínimas, ajustar cantidades en tiempo real y trabajar en entorno local (`localhost`) sin depender de hosting pago.
 
